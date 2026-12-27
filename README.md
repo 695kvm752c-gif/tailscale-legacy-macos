@@ -79,7 +79,7 @@ doc/backport-notes.md               the full how-it-works + audit method
 | OS X 10.9 Mavericks (x86_64) | ✅ 1.106.7 running, joined, p2p verified |
 | OS X 10.6 Snow Leopard | ✅ 1.102.4 running (Core 2 Duo, GOAMD64=v1), joined on real hardware — needs 4 extra stubs + peercred patch (below) |
 
-1.106.4 (Go 1.27.4) builds with no new patches or stubs: the undefined-symbol
+1.106.7 (Go 1.27.5) builds with no new patches or stubs: the undefined-symbol
 audit against the hardware-proven 1.102.4 binaries adds only `arc4random`,
 `pthread_attr_destroy`, `sendmsg`, `socketpair` and `umask`, all present in
 10.6/10.9 libSystem. Not yet re-run on the target Macs.
