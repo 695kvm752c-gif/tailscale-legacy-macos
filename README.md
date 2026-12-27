@@ -39,7 +39,7 @@ an auth key in the same step. Remove with `scripts/uninstall.sh`.
 
 ```sh
 ./shim/fetch-shim.sh old-mac          # once: pull MacPorts' compat lib from the target
-./build.sh 1.106.4                       # → out/tailscale{,d}  (MACOS_MIN=10.6 → out-macos10.6/)
+./build.sh 1.106.7                       # → out/tailscale{,d}  (MACOS_MIN=10.6 → out-macos10.6/)
 ./installer/build-pkg.sh                 # optional: flat .pkg
 ./deploy/install.sh old-mac tskey-auth-...   # remote install + launchd + join
 ```
