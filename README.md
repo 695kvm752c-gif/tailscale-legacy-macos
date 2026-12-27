@@ -76,7 +76,7 @@ doc/backport-notes.md               the full how-it-works + audit method
 
 | Target | State |
 |---|---|
-| OS X 10.9 Mavericks (x86_64) | ✅ 1.102.4 running, joined, p2p verified |
+| OS X 10.9 Mavericks (x86_64) | ✅ 1.106.7 running, joined, p2p verified |
 | OS X 10.6 Snow Leopard | ✅ 1.102.4 running (Core 2 Duo, GOAMD64=v1), joined on real hardware — needs 4 extra stubs + peercred patch (below) |
 
 1.106.4 (Go 1.27.4) builds with no new patches or stubs: the undefined-symbol
