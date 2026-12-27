@@ -4,7 +4,7 @@ Run a **current Tailscale client natively on ancient macOS** — proven on OS X
 10.9 Mavericks (2013), joining a 2026 tailscale.com tailnet as a first-class
 node (WireGuard tunnel, `tailscale up --authkey`, MagicDNS, the works).
 
-Built with tailscale **1.106.4** / Go **1.27.4** (first proven on hardware with 1.102.4 / Go 1.26.6) targeting
+Built with tailscale **1.106.7** / Go **1.27.5** (first proven on hardware with 1.102.4 / Go 1.26.6) targeting
 `darwin/amd64`, deploying from a modern Mac (arm64, Xcode clang).
 
 ## Why this exists
@@ -26,7 +26,7 @@ current tailscale runs fine — 17 years of OS underneath, zero spoofing.
 to the old Mac, then either:
 
 ```sh
-# .pkg (GUI Installer, or:)          sudo installer -pkg tailscale-1.106.4-macos10.9.pkg -target /
+# .pkg (GUI Installer, or:)          sudo installer -pkg tailscale-1.106.7-macos10.9.pkg -target /
 # tarball:                           tar xzf …tar.gz && cd … && sudo AUTHKEY=tskey-… ./install.sh
 # Snow Leopard (Core 2 CPUs):        use the *-macos10.6.pkg — GOAMD64=v1 flavor
 ```
