@@ -1,0 +1,35 @@
+name: Build Tailscale for High Sierra
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.27.4'
+          cache: false
+
+      - name: Build and package Tailscale
+        run: |
+          chmod +x scripts/release.sh
+          scripts/release.sh 1.106.4
+
+      - name: Upload installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: tailscale-1.106.4-high-sierra
+          path: dist/1.106.4/
+          retention-days: 30
+          if-no-files-found: error
